@@ -10,6 +10,11 @@ Instructions for creating a NetASM VM using VirtualBox
     $ sudo apt-get update
     ```
 
+* Install Git
+    ``` bash
+    $ sudo apt-get install git
+    ```
+
 ### Installing Haskell Platform
 
 Perform the following steps to install Haskell platform on your machine:
