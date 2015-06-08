@@ -1,5 +1,5 @@
 ## NetASM Homepage
-<http://netasm.org>
+<www.netasm.org>
 
 ---
 
