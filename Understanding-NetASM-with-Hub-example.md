@@ -26,7 +26,7 @@ Almost every program in NetASM, starts by importing three modules:
 
     > Note: in actual system, based on FPGA or any other network device, this header information will be passed on to NetASM from the packet parser.
 
-A code `c`, shown in the latter half of the program above, is an ordered list of NetASM topology instructions. The code `c` contains two instructions: `OPF` and `HLT`. The `OPF` instruction performs an `Xor` operation on the `inport` field with a vector of all 1s and stores its result in the `outport` field of the header. The `Xor` operation sets all bits of the `outport` field (which is a bitmap) to 1s except the bit for the incoming port, effectively performing a flood operation. A brief description and usage of `OPF` and `HLT` instructions are provided in the [Appendix]().
+A code `c`, shown in the latter half of the program above, is an ordered list of NetASM topology instructions. The code `c` contains two instructions: `OPF` and `HLT`. The `OPF` instruction performs an `Xor` operation on the `inport` field with a vector of all 1s and stores its result in the `outport` field of the header. The `Xor` operation sets all bits of the `outport` field (which is a bitmap) to 1s except the bit for the incoming port, effectively performing a flood operation. A brief description and usage of `OPF` and `HLT` instructions are provided in the [Appendix](NetASM-Instruction-Set).
 
 ### Running the Hub program
 
