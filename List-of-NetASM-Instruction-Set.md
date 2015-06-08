@@ -1,4 +1,8 @@
-## List of NetASM Instruction Set
+NetASM instructions are grouped into three main categories:
+
+* Initialization Instructions
+* Topology Instructions
+* Control Instructions
 
 ### Initialization Instructions
 
@@ -38,6 +42,3 @@ Instruction | Description | Usage
 ----------- | ----------- | -----
 **WRR (Reg, Val)** | **Write Register:** write register (`r`) with value (`v`) | **WRR(“r0”, 10):** Write register `r0` with default value of 10
 **WRT (Tbl, Ptrn, Val)** | **Write table with pattern [(f,v)] at index value:** write table (`t`) with pattern (`p`) at index value (`v`) | **WRT(t0, [("inport", 1)], 1):** Write the pattern, `inport=1`, in table `t0` at index value 1
-
----
-Learning Haskell: http://learnyouahaskell.com
