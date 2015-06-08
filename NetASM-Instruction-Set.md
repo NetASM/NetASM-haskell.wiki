@@ -4,6 +4,8 @@ NetASM instructions are grouped into three main categories:
 * Topology Instructions
 * Control Instructions
 
+The syntax of the NetASM language is defined in the `Core/Language.hs` file.
+
 ### Initialization Instructions
 
 Instruction | Description | Usage
